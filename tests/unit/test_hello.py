@@ -1,6 +1,6 @@
 import unittest
 
-from src.hello import Hello
+from hello import Hello
 
 
 class TestHello(unittest.TestCase):

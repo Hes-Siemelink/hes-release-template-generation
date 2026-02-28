@@ -12,6 +12,9 @@ package-lock.json
 src/__pycache__/
 tests/__pycache__/
 venv
+.venv
+*.egg-info
+*.pyc
 
 # IntelliJ
 .shelf/

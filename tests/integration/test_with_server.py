@@ -1,6 +1,6 @@
 import unittest
 
-from src.sample_server_task import ServerQuery
+from sample_server_task import ServerQuery
 
 
 class TestServerQuery(unittest.TestCase):
