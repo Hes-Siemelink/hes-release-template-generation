@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "hes_release_template_generation",
+  "project_id": "92e6d96c-cbfa-4cee-bbca-1ce4678c29ed"
+}

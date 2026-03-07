@@ -34,3 +34,7 @@ venv
 .scala_dependencies
 .cache-main
 .cache-tests
+
+# Dolt database files (added by bd init)
+.dolt/
+*.db
