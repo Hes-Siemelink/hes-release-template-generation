@@ -130,10 +130,11 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "digitalai-release-sdk" },
+    { name = "pyyaml" },
     { name = "release-api-client-python" },
 ]
 
-[package.optional-dependencies]
+[package.dev-dependencies]
 dev = [
     { name = "pytest" },
 ]
@@ -141,10 +142,12 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "digitalai-release-sdk", specifier = ">=25.3.1" },
-    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
+    { name = "pyyaml", specifier = ">=6.0.3" },
     { name = "release-api-client-python", git = "https://github.com/Hes-Siemelink/release-api-client-python.git" },
 ]
-provides-extras = ["dev"]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=9.0.2" }]
 
 [[package]]
 name = "idna"

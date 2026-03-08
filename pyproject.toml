@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "digitalai-release-sdk>=25.3.1",
+    "pyyaml>=6.0.3",
     "release-api-client-python",
 ]
 
@@ -15,11 +16,6 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
-[project.optional-dependencies]
-dev = [
-    "pytest>=8.0.0",
-]
 
 [tool.pytest.ini_options]
 markers = [
@@ -31,3 +27,8 @@ python_files = ["test_*.py"]
 
 [tool.uv.sources]
 release-api-client-python = { git = "https://github.com/Hes-Siemelink/release-api-client-python.git" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
