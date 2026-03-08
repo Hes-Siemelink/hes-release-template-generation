@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "digitalai-release-sdk>=25.3.1",
+    "release-api-client-python",
 ]
 
 [build-system]
@@ -27,3 +28,6 @@ markers = [
 ]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
+
+[tool.uv.sources]
+release-api-client-python = { git = "https://github.com/Hes-Siemelink/release-api-client-python.git" }
