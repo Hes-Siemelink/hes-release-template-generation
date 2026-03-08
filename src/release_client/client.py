@@ -1,5 +1,3 @@
-from typing import Optional
-
 import requests
 from digitalai.release.release_api_client import ReleaseAPIClient
 
@@ -7,7 +5,6 @@ from com.xebialabs.xlrelease.api.v1.phase_api import PhaseApi
 from com.xebialabs.xlrelease.api.v1.task_api import TaskApi
 from com.xebialabs.xlrelease.api.v1.template_api import TemplateApi
 from com.xebialabs.xlrelease.api.v1.folder_api import FolderApi
-from com.xebialabs.xlrelease.domain import Release
 
 from .config import ReleaseConfig
 
@@ -44,26 +41,6 @@ class ReleaseClient:
     @property
     def folder_api(self) -> FolderApi:
         return FolderApi(self._api_client)
-
-    def create_template(
-        self, title: str, folder_id: Optional[str] = None
-    ) -> Release:
-        """Create an empty release template via POST /api/v1/templates.
-
-        This endpoint is not yet in the release-api-client-python library.
-        """
-        payload = {"title": title, "type": "xlrelease.Release"}
-        params = {}
-        if folder_id:
-            params["folderId"] = folder_id
-        response = self._api_client.post(
-            "/api/v1/templates", json=payload, params=params
-        )
-        return Release.from_response(response)
-
-    def delete_template(self, template_id: str) -> None:
-        """Delete a template by ID."""
-        self._api_client.delete(f"/api/v1/templates/{template_id}")
 
     def ping(self) -> dict:
         """Check if the Release server is reachable. Returns status dict."""

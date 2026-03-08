@@ -108,6 +108,7 @@ When committing changes to the project, follow these rules:
     - Must not exceed 70 characters.
     - Write the summary as a user-focused release note item, describing the functional change or improvement from the
       perspective of a non-developer stakeholder.
+    - If a new feature is added, start the summary with the 💫 emoji. The 💫 entries tell the story at a glance.
     - Avoid technical or code-centric language in the summary; save those details for the content/body.
     - For non-functional updates (refactoring, documentation, etc.), do not use any emoji.
     - For bug fixes, use exactly: `Bug fix` as the summary.

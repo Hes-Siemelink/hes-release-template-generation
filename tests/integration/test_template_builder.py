@@ -49,4 +49,4 @@ class TestCreateTemplateSkeleton:
         assert template.phases[2].tasks[0].title == "Deploy to Staging"
 
         # Cleanup
-        client.delete_template(summary.template_id)
+        client.template_api.deleteTemplate(summary.template_id)

@@ -44,7 +44,9 @@ def create_template_skeleton(
     Returns:
         TemplateSummary with template ID and what was created
     """
-    template = client.create_template(title, folder_id=folder_id)
+    template = client.template_api.createTemplate(
+        Release(title=title), folderId=folder_id
+    )
 
     # New templates come with a default "New Phase" -- delete it
     _delete_default_phases(client, template)

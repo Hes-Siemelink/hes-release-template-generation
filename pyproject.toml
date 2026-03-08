@@ -26,7 +26,7 @@ testpaths = ["tests"]
 python_files = ["test_*.py"]
 
 [tool.uv.sources]
-release-api-client-python = { git = "https://github.com/Hes-Siemelink/release-api-client-python.git" }
+release-api-client-python = { path = "../release-api-client-python", editable = true }
 
 [dependency-groups]
 dev = [

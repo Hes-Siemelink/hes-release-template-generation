@@ -143,7 +143,7 @@ dev = [
 requires-dist = [
     { name = "digitalai-release-sdk", specifier = ">=25.3.1" },
     { name = "pyyaml", specifier = ">=6.0.3" },
-    { name = "release-api-client-python", git = "https://github.com/Hes-Siemelink/release-api-client-python.git" },
+    { name = "release-api-client-python", editable = "../release-api-client-python" },
 ]
 
 [package.metadata.requires-dev]
@@ -437,11 +437,19 @@ wheels = [
 [[package]]
 name = "release-api-client-python"
 version = "0.1.0"
-source = { git = "https://github.com/Hes-Siemelink/release-api-client-python.git#697a6b45c651c1bd131b5a4a4821537a24b4ca64" }
+source = { editable = "../release-api-client-python" }
 dependencies = [
     { name = "digitalai-release-sdk" },
     { name = "pydantic" },
 ]
+
+[package.metadata]
+requires-dist = [
+    { name = "digitalai-release-sdk", specifier = ">=25.3.1" },
+    { name = "pydantic", specifier = ">=2.12.5" },
+    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
+]
+provides-extras = ["dev"]
 
 [[package]]
 name = "requests"
